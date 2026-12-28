@@ -1,0 +1,6 @@
+{
+  "name": "Pink Outdoor Rental Pro",
+  "description": "Enterprise outdoor gear rental management system and multi-tenant SaaS platform with real-time PostgreSQL inventory, booking calendar, POS, returns, maintenance, and accounting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
